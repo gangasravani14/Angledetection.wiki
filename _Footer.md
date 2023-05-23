@@ -70,10 +70,10 @@ analysis and recognition.
 ***
 
 **Team members:**
-> Ganga sravani
-> Almas bhanu
-> Akshay kumar
-> Mallikarjuna
-> Anitha rani
-> Chandralekha
-> syra bhanu
+1.  Ganga sravani
+1.  Almas bhanu
+1.  Akshay kumar
+1.  Mallikarjuna
+1.  Anitha rani
+1.  Chandralekha
+1.  syra bhanu
