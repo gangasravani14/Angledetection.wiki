@@ -1,1 +1,1 @@
-Welcome to the Angledetection wiki!
+**Angle detection**
