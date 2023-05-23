@@ -1,4 +1,5 @@
-Title: Angle Detection Using Computer Vision and OpenCV
+**Angle detection**
+Title: Angle detection between two flat objects Using Computer Vision and OpenCV
 *  Introduction:
 This project focuses on developing a system for angle detection
 using computer vision techniques and the OpenCV library. By
