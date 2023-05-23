@@ -1,17 +1,26 @@
-**Angle detection**
+
 Title: Angle detection between two flat objects Using Computer Vision and OpenCV
-*  Introduction:
+
+***
+
+*  **Introduction:**
 This project focuses on developing a system for angle detection
 using computer vision techniques and the OpenCV library. By
 leveraging image processing algorithms and OpenCV's functionality,
 the system aims to accurately detect angles in various applications,
 such as robotics, object recognition, and image analysis.
-*  Problem Statement:
+
+***
+
+*  **Problem Statement:**
 The project aims to address the challenge of accurately detecting
 angles in images using computer vision techniques. This involves
 identifying the presence of angles, determining their magnitude, and
 visualizing the results for interpretation and analysis.
-*  Methodology:
+
+***
+
+*  **Methodology:**
 The proposed methodology for angle detection involves the
 following steps:
 1.  Image Acquisition: The system captures images using a camera
@@ -38,13 +47,19 @@ geometric properties of intersecting lines.
 overlaying them on the original image. This provides a clear
 representation of the presence and magnitude of each angle, aiding
 interpretation and analysis.
-*  Results and Discussion:
+
+***
+
+*  **Results and Discussion:**
 The system successfully detects angles in various images with a
 high degree of accuracy. Experimental evaluation and testing on
 different datasets show reliable angle detection performance. The
 system is capable of handling real-time angle detection applications
-and provides visually interpretable results for further analysis
-*  Conclusion:
+and provides visually interpretable results for further analysis. 
+
+***
+
+*  **Conclusion:**
 In conclusion, the developed system effectively detects angles in
 images using computer vision techniques and the OpenCV library.
 By leveraging edge detection, contour extraction, line fitting, and
@@ -52,11 +67,13 @@ angle calculation algorithms, the system achieves accurate angle
 detection, making it a valuable tool for applications requiring angle
 analysis and recognition.
 
+***
+
 **Team members:**
-1.Ganga sravani
-2.Almas bhanu
-3.Akshay kumar
-4.Mallikarjuna
-5.Anitha rani
-6.Chandralekha
-7.syra bhanu
+> Ganga sravani
+> Almas bhanu
+> Akshay kumar
+> Mallikarjuna
+> Anitha rani
+> Chandralekha
+> syra bhanu
